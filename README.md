@@ -25,10 +25,6 @@
 **Issue 2:** Cursor did not automatically detect the cloned repository on first open.
 **Solution:** Used File > Open Folder to manually point Cursor to the cloned repository directory.
 
-**Issue 3:** Initial push required Git identity configuration on the local machine.
-**Solution:** Ran the following commands in the terminal before committing:
-git config --global user.email "yogarosmananda@gmail.com"
-git config --global user.name "Yoga Rosmananda"
 
 ## Notes
 
